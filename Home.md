@@ -28,43 +28,43 @@ e.g `block`(tailwind) - `display: block`(css)
 These classes define your component visibility 
 Display
 
-* block – display: block
+* `block – display: block` /n
   _(The element takes up the full width available.)_
-* inline-block – display: inline-block
+* `inline-block – display: inline-block`
   _(The element takes up only as much space as needed, but allows other elements next to it.)_
-* inline – display: inline
+* `inline – display: inline` /n
   _(The element only takes up the space of its content, allowing other elements beside it.)_
-* flex – display: flex
+* `flex – display: flex`
   _(The element becomes a flexible container for its children, aligning them in rows or columns.)_
-* inline-flex – display: inline-flex
+* `inline-flex – display: inline-flex`
   _(Like flex, but allows other elements next to it.)_
-* grid – display: grid
+* `grid – display: grid`
   _(Turns the element into a grid container, which allows placing children in rows and columns.)_
-* hidden – display: none
+* `hidden – display: none`
   _(Makes the element invisible and removes it from the layout.)_
 
 ## Flexbox
 These classes define the layout of your components (Flexbox is a one-dimensional layout method for arranging items in rows or columns)
 
-* flex-row – flex-direction: row
+* `flex-row – flex-direction: row`
   _(Items inside are arranged in a row, left to right.)_
-* flex-col – flex-direction: column
+* `flex-col – flex-direction: column`
   _(Items inside are arranged in a column, top to bottom.)_
 * justify-center – justify-content: center
   _(Items are centered horizontally.)_
-* justify-between – justify-content: space-between
+* `justify-between – justify-content: space-between`
   _(Items are spread out with space between them.)_
-* justify-end – justify-content: flex-end
+* `justify-end – justify-content: flex-end`
   _(Items are pushed to the right side.)_
-* items-center – align-items: center
+* `items-center – align-items: center`
   _(Items are centered vertically.)_
-* items-start – align-items: flex-start
+* `items-start – align-items: flex-start`
   _(Items are aligned at the top.)_
-* self-start – align-self: flex-start
+* `self-start – align-self: flex-start`
   _(This item is aligned at the top, different from others.)_
-* flex-wrap – flex-wrap: wrap
+* `flex-wrap – flex-wrap: wrap`
   _(Items wrap onto the next line if they don't fit.)_
-* flex-1 – flex-grow: 1
+* `flex-1 – flex-grow: 1`
   _(The item grows to take up all available space.)_
  
 
