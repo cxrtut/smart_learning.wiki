@@ -106,46 +106,46 @@ These classes help you format your text/font elements, format sizing, color, bol
 
 **Text size:**
 
-* text-xs – font-size: 0.75rem 
+* `text-xs – font-size: 0.75rem ` <br/>
   (Extra small text size.)
-* text-sm – font-size: 0.875rem
+* `text-sm – font-size: 0.875rem` <br/>
   (Small text size.)
-* text-base – font-size: 1rem
+* `text-base – font-size: 1rem` <br/>
   (Normal text size.)
-* text-xl – font-size: 1.25rem
+* `text-xl – font-size: 1.25rem` <br/>
   (Large text size.)
-* text-2xl – font-size: 1.5rem
+* `text-2xl – font-size: 1.5rem` <br/>
   (Extra large text size.)
 
 **Font weight:**
 
-* font-thin – font-weight: 100
+* `font-thin – font-weight: 100` <br/>
   (Very light/thin text.)
-* font-light – font-weight: 300
+* `font-light – font-weight: 300` <br/>
   (Light text.)
-* font-normal – font-weight: 400
+* `font-normal – font-weight: 400` <br/>
   (Normal weight text.)
-* font-semibold – font-weight: 600
+* `font-semibold – font-weight: 600` <br/>
   (Slightly bold text.)
-* font-bold – font-weight: 700
+* `font-bold – font-weight: 700` <br/>
   (Bold text.)
 
 **Text alignment:**
 
-* text-left – text-align: left
+* `text-left – text-align: left` <br/>
   (Aligns text to the left.)
-* text-center – text-align: center
+* `text-center – text-align: center` <br/>
   (Aligns text to the center.)
-* text-right – text-align: right
+* `text-right – text-align: right` <br/>
   (Aligns text to the right.)
 
 **Text color:**
 
-* text-black – color: black
+* `text-black – color: black` <br/>
   (Black text color.)
-* text-white – color: white
+* `text-white – color: white` <br/>
   (White text color.)
-* text-gray-500 – color: #6b7280
+* `text-gray-500 – color: #6b7280` <br/>
   (Medium gray text color.)
 
 ## Colors
@@ -153,22 +153,22 @@ These classes help you set colors for the various elements in your application
 
 **Background color:**
 
-* bg-white – background-color: white
+* `bg-white – background-color: white` <br/>
   (White background.)
-* bg-gray-100 – background-color: #f3f4f6
+* `bg-gray-100 – background-color: #f3f4f6` <br/>
   (Very light gray background.)
-* bg-blue-500 – background-color: #3b82f6
+* `bg-blue-500 – background-color: #3b82f6` <br/>
   (Medium blue background.)
-* bg-red-500 – background-color: #ef4444
+* `bg-red-500 – background-color: #ef4444` <br/>
   (Medium red background.)
 
 **Text color:**
 
-* text-black – color: black
+* `text-black – color: black` <br/>
   (Black text color.)
-* text-white – color: white
+* `text-white – color: white` <br/>
   (White text color.)
-* text-gray-500 – color: #6b7280
+* `text-gray-500 – color: #6b7280` <br/>
   (Medium gray text color.)
 
 
@@ -177,34 +177,34 @@ These classes help you define the border of your elements.
 
 **Border width:**
 
-* border – border-width: 1px
+* `border – border-width: 1px` <br/>
   (Thin border around the element.)
-* border-2 – border-width: 2px
+* `border-2 – border-width: 2px` <br/>
   (Medium-thickness border.)
-* border-4 – border-width: 4px
+* `border-4 – border-width: 4px` <br/>
   (Thick border.)
 
 
 **Border radius:**
 
-* rounded-none – border-radius: 0
+* `rounded-none – border-radius: 0` <br/>
   (No rounded corners.)
-* rounded-sm – border-radius: 0.125rem
+* `rounded-sm – border-radius: 0.125rem` <br/>
   (Slightly rounded corners.)
-* rounded – border-radius: 0.25rem
+* rounded – border-radius: 0.25rem` <br/>
   (Moderate rounded corners.)
-* rounded-lg – border-radius: 0.5rem
+* `rounded-lg – border-radius: 0.5rem` <br/>
   (Large rounded corners.)
-* rounded-full – border-radius: 9999px
+* `rounded-full – border-radius: 9999px` <br/>
   (Completely circular or oval corners.)
 
 **Border color:**
 
-* border-black – border-color: black
+* `border-black – border-color: black` <br/>
   (Black border.)
-* border-white – border-color: white
+* `border-white – border-color: white` <br/>
   (White border.)
-* border-gray-500 – border-color: #6b7280
+* `border-gray-500 – border-color: #6b7280` <br/>
   (Medium gray border.)
 
 ## Sizing
@@ -212,20 +212,20 @@ These classes help you define the sizing of your elements, specify how wide or l
 
 **Width:**
 
-* w-1/2 – width: 50%
+* `w-1/2 – width: 50%` <br/>
   (Takes up 50% of the available width.)
-* w-full – width: 100%
+* `w-full – width: 100%` <br/>
   (Takes up the full width.)
-* w-screen – width: 100vw
+* `w-screen – width: 100vw` <br/>
   (Takes up the full width of the viewport.)
 
 **Height:**
 
-* h-1/2 – height: 50%
+* `h-1/2 – height: 50%` <br/>
   (Takes up 50% of the available height.)
-* h-full – height: 100%
+* `h-full – height: 100%` <br/>
   (Takes up the full height.)
-* h-screen – height: 100vh
+* `h-screen – height: 100vh` <br/>
   (Takes up the full height of the viewport.)
 
 
@@ -234,18 +234,18 @@ These classes help you define how visible your elements are as well as specifyin
 
 **Box shadow:**
 
-* shadow-sm – small shadow
+* `shadow-sm – small shadow` <br/>
   (Adds a small shadow around the element.)
-* shadow – medium shadow
+* `shadow – medium shadow` <br/>
   (Adds a regular shadow.)
-* shadow-lg – large shadow
+* `shadow-lg – large shadow` <br/>
   (Adds a large shadow.)
-* shadow-none – no shadow
+* `shadow-none – no shadow` <br/>
   (Removes any shadow.)
 
 **Opacity:*
 
-* opacity-100 – opacity: 1
+* `opacity-100 – opacity: 1` <br/>
   (Fully visible, no transparency.)
-* opacity-75 – `opacity
+* `opacity-75 – opacity`
 
