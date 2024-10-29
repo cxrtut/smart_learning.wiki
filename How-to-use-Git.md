@@ -62,5 +62,6 @@ Congratulations you've made it this far in your code, you are now ready to make 
 1. Step #1
 Head out to the repository on GitHub
 2. Step #2
-Navigate to the pull request tab
+Navigate to the pull request tab.
+![Image](https://drive.google.com/file/d/10j8hN0DlGveKP9yO7KR1qEIC3cWmIokc/view?usp=sharing)
  
