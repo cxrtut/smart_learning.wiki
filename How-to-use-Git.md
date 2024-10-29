@@ -59,9 +59,31 @@ Once all the above steps have been completed, please move on to the next section
 
 Congratulations you've made it this far in your code, you are now ready to make a PR for testing.
 
-1. Step #1
+### 1. Step #1 <br/>
 Head out to the repository on GitHub
-2. Step #2
-Navigate to the pull request tab.
-![Image](https://drive.google.com/file/d/10j8hN0DlGveKP9yO7KR1qEIC3cWmIokc/view?usp=sharing)
- 
+
+### 2. Step #2 <br/>
+Navigate to the pull request tab. <br/>
+![screen1Git](https://github.com/user-attachments/assets/3ab39d61-9185-4c80-a61f-06cc94ce6080)
+
+### 3. Step #3 <br/>
+Once on PR tab, create a new PR <br/>
+![screen2Git](https://github.com/user-attachments/assets/895d43d5-b479-4d7f-a1e7-c196a45ce51d)
+
+### 4. Step #4 <br/>
+Select where you want the PR to take effect from `base: testing, compare: your_branch` <br/>
+![screen4Git](https://github.com/user-attachments/assets/061f09b4-b730-4856-8364-e103e604c412)
+
+### 5. Step #5 <br/>
+Create a title and description for your PR <br/>
+![screen5Git](https://github.com/user-attachments/assets/ab776bff-0a69-41ef-8128-3297eea15715)
+
+**NB: Use your ticket name as your PR title and your ticket description as your PR description**
+
+### 6. Step #6 <br/>
+Set the reviewer for your code, when creating a PR for testing, set @Kaizer as your code reviewer <br/>
+![screen6Git](https://github.com/user-attachments/assets/81083418-2b5d-4add-8bda-244f782e0db5)
+
+
+## Conclusion
+Please follow this guide to avoid confusion and chaos, PLEASE AND THANK YOU!
